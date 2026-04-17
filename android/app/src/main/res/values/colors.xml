@@ -1,0 +1,17 @@
+<resources>
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="accent">#FFA726</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="bg">#FFF6F7FB</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF616161</color>
+    <color name="divider">#FFE0E0E0</color>
+
+    <!-- Booking status colors -->
+    <color name="status_pending">#FFB300</color>
+    <color name="status_confirmed">#43A047</color>
+    <color name="status_completed">#1E88E5</color>
+    <color name="status_cancelled">#E53935</color>
+</resources>
